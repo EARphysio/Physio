@@ -1,4 +1,5 @@
 <!DOCTYPE html>
+<!-- 本次改動 1：原 book.html 改名為 booking.html，官網預約入口請同步指向 booking.html。 -->
 <html lang="zh-TW">
 <head>
   <meta charset="UTF-8" />
@@ -470,6 +471,9 @@
 
   <script src="js/main.js"></script>
   <script>
+    // 本次改動 2：填入已部署本次 Code.gs 的預約 Web App /exec 網址。
+    // 目前保留附件中的網址。若更新的是同一個部署，網址可沿用；
+    // 若部署到另一個 Apps Script 專案，請改成該專案的新 /exec 網址。
     const GAS_URL = 'https://script.google.com/macros/s/AKfycbyYCKI_wjYXYQ_V7QPz2hHxOzDDvCgSBeECQ4sEiYQGq1icjhG1EbPZg86dABSeNMpEnw/exec';
                     
     const bodyLocations = ["頭頸", "肩膀", "上肢麻痛感", "上背膏肓", "腰薦椎區域", "骨盆/臀部", "髖關節", "膝關節", "踝關節/足底"];
